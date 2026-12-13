@@ -1,0 +1,133 @@
+<?xml version=\"1.0\" encoding=\"utf-8\"?>
+<PanelDescription>k9e 35 02 0b Single DSI Cmd Mode AMOLED Panel with DSC (1080x2400 24bpp)</PanelDescription>
+<Group id=\"Active Timing\">
+ <HorizontalActive>1080</HorizontalActive>
+ <HorizontalFrontPorch>16</HorizontalFrontPorch>
+ <HorizontalBackPorch>8</HorizontalBackPorch>
+ <HorizontalSyncPulse>8</HorizontalSyncPulse>
+ <HorizontalSyncSkew>0</HorizontalSyncSkew>
+ <HorizontalLeftBorder>0</HorizontalLeftBorder>
+ <HorizontalRightBorder>0</HorizontalRightBorder>
+ <VerticalActive>2400</VerticalActive>
+ <VerticalFrontPorch>4</VerticalFrontPorch>
+ <VerticalBackPorch>8</VerticalBackPorch>
+ <VerticalSyncPulse>4</VerticalSyncPulse>
+ <VerticalSyncSkew>0</VerticalSyncSkew>
+ <VerticalTopBorder>0</VerticalTopBorder>
+ <VerticalBottomBorder>0</VerticalBottomBorder>
+ <InvertDataPolarity>False</InvertDataPolarity>
+ <InvertVsyncPolairty>False</InvertVsyncPolairty>
+ <InvertHsyncPolarity>False</InvertHsyncPolarity>
+ <BorderColor>0x0</BorderColor>
+</Group>
+<Group id="Display Interface">
+ <InterfaceType>9</InterfaceType>
+ <InterfaceColorFormat>3</InterfaceColorFormat>
+</Group>
+<Group id="DSI Interface">
+ <DSIChannelId>2</DSIChannelId>
+ <DSIVirtualId>0</DSIVirtualId>
+ <DSIFlags>0x8</DSIFlags>
+ <DSIColorFormat>36</DSIColorFormat>
+ <DSITrafficMode>1</DSITrafficMode>
+ <DSILanes>4</DSILanes>
+ <DSIRefreshRate>0x3C0000</DSIRefreshRate>
+ <DSIDSCEnable>True</DSIDSCEnable>
+ <DSIDSCMajor>1</DSIDSCMajor>
+ <DSIDSCMinor>1</DSIDSCMinor>
+ <DSIDSCScr>0</DSIDSCScr>
+ <DSIDSCProfileID>8</DSIDSCProfileID>
+ <DSIDSCSliceWidth>1080</DSIDSCSliceWidth>
+ <DSIDSCSliceHeight>12</DSIDSCSliceHeight>
+ <DSIDSCSlicePerPacket>1</DSIDSCSlicePerPacket>
+ <DSIBitClockFrequency>831000000</DSIBitClockFrequency>
+ <DSILP11AtInit>True</DSILP11AtInit>
+ <DSICmdSwapInterface>False</DSICmdSwapInterface>
+ <DSICmdUsingTrigger>False</DSICmdUsingTrigger>
+ <DSIEnableAutoRefresh>True</DSIEnableAutoRefresh>
+ <DSIAutoRefreshFrameNumDiv>1</DSIAutoRefreshFrameNumDiv>
+  <DSITECheckEnable>True</DSITECheckEnable>
+ <DSITEUsingDedicatedTEPin>True</DSITEUsingDedicatedTEPin>
+ <DSITEvSyncStartPos>2400</DSITEvSyncStartPos>
+ <DSITEvSyncInitVal>2400</DSITEvSyncInitVal>
+ <DSIControllerMapping>
+  00
+ </DSIControllerMapping>
+</Group>
+<DSIInitSequence>
+ 15 90 01
+ 39 91 89 28 00 0C C2 00 03 1C 01 7E 00 0F 08 BB 04 3D 10 F0
+ 15 03 01
+ 05 2C
+ 15 35 00
+ 39 2A 00 00 04 37
+ 39 2B 00 00 09 5F
+ 15 53 20
+ 39 F0 55 AA 52 08 00
+ 15 B2 19
+ 15 6F 02
+ 39 B2 08 08
+ 39 51 07 FF 0F FE
+ 15 2F 01
+ 15 B5 94
+ 15 82 AE
+ 15 5F 01
+ 39 BE 0E 0B
+ 15 6F 05
+ 15 BE 88
+ 15 6F 1F
+ 39 B2 00 30
+ 15 6F 17
+ 39 B2 07 FF
+ 39 F0 55 AA 52 08 07
+ 15 6F 05
+ 15 C0 55
+ 15 6F 00
+ 39 CD 21 00 28 A4 28 A4 00 00 3F DF 9D 50 3F DF 9D 50 80 06 73 A9 10 71 B6 FC 82 1C 62 33 D0 28 A4 0F 9A 9A 00 00 00 00 00 00 00 00 00
+ 39 CE 27 00 28 A4 28 A4 00 00 00 00 00 00 3F DF 9D 50 80 00 00 00 00 72 1D FC 82 83 62 33 D0 00 00 03 66 9A 00 00 00 00 00 00 00 00 00
+ 39 CF 2D 00 28 A4 28 A4 00 00 3F DF 9D 50 80 00 00 00 00 00 00 00 00 81 B6 63 82 1C C9 33 80 00 00 0C 9A 66 00 00 00 00 00 00 00 00 00
+ 39 D0 2B 00 28 A4 28 A4 00 00 00 00 00 00 80 00 00 00 7F F9 8C 56 F0 82 1D 63 82 83 C9 33 8F D7 5C 00 66 66 00 00 00 00 00 00 00 00 00
+ 39 F0 55 AA 52 08 01
+ 15 6F 01
+ 39 D2 00 00 11
+ 15 6F 06
+ 15 D2 05
+ 15 6F 09
+ 39 D2 00 00
+ 15 6F 0F
+ 15 D2 00
+ 15 CE 00
+ 39 FF AA 55 A5 80
+ 15 6F 61
+ 15 F3 80
+ 39 F0 55 AA 52 08 00
+ 15 C0 46
+ 15 6F 06
+ 39 B5 2D 19 32
+ 15 6F 0B
+ 39 B5 33 23 2D
+ 15 6F 26
+ 39 B4 09 0C 03 CC 03 CC 03 CC 03 CC
+ 15 6F 02
+ 39 EC 80 10
+ 39 F0 55 AA 52 08 01
+ 39 CE 08 00 01 00 04
+ 05 11
+ FF 78
+ 05 29
+ 39 F0 55 AA 52 08 01
+ 39 CE 00 00 01 00 04
+</DSIInitSequence>
+<DSITermSequence>
+ 05 28
+ FF 0A
+ 05 10
+ FF 64
+</DSITermSequence>
+<Group id='Backlight Configuration'>
+ <BacklightType>3</BacklightType>
+ <BacklightPmicControlType>2</BacklightPmicControlType>
+ <BacklightBitWidth>11</BacklightBitWidth>
+ <BacklightDefault>15</BacklightDefault>
+ <DisplayResetInfo>0 2000 2000 10000 0</DisplayResetInfo>
+</Group>
